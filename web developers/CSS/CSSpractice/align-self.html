@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section {
+  display: flex;
+  align-items: center;
+  height: 120px;
+  background: beige;
+}
+
+div {
+  height: 60px;
+  background: cyan;
+  margin: 5px;
+
+}
+
+div:nth-child(3) {
+  align-self: flex-end;
+  background: pink;
+}
+.Item1{
+    background:red;
+    align-self:start;
+}
+    </style>
+</head>
+<body>
+    <section>
+  <div class="Item1">Item #1</div>
+  <div>Item #2</div>
+  <div>Item #3</div>
+</section>
+</body>
+</html>

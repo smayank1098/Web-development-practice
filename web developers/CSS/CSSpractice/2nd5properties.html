@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            background-color: yellow;
+            color: red;
+            font-size: 50px;
+            width: 90px;
+            inline-size: 900px;
+        }
+        .hi{
+            background-color: yellow;
+            color: rgb(99, 50, 142);
+            width:200px;
+            min-width: 0%;
+            max-width: 200px;
+            inline-size: 190rem;
+        }
+        .hello{
+            background-color: yellow;
+            color: rgb(99, 50, 142);
+      
+            min-height: 0px;
+            max-height: 140px;                                                                       
+           
+            block-size: 10rem;
+
+        }
+        .good{
+            background-color: yellow;
+            color: rgb(99, 50, 142);
+            font-size: 60px;
+            height: 2500px;                                                                       
+            min-height: 0px;
+            max-height: 110px;
+            block-size: 2000px;
+            aspect-ratio: 3/3;
+            width: 200px;
+            height:200px;
+            background-color: yellow;
+            box-sizing:border-box;
+            border: 5px solid black;
+        }
+        .card { box-sizing: border-box; width: 80%; min-width: 16rem; max-width: 36rem; min-height: 12rem; height: auto; margin-inline: auto; padding: 1.5rem; background: white; border: 2px solid #4f46e5; border-radius: 1rem; }
+    .card h1 { margin-top: 0; font-size: 1.5rem;box-sizing:content-box; }
+    .box{
+        box-sizing: border-box;
+        width: 200px;
+        height: 200px;
+        padding: 20px;
+        border: 5px solid black;
+        margin: 10px;
+        aspect-ratio: 9/9;
+    }
+    </style>
+</head>
+<body>
+    <h1>Welcome to My Page</h1>
+    <div class="hi"><p>This is a paragraph with the same styles.</p> </div>
+    <p class="hello">This is another paragraph with different styles.</p>
+    <p class="good">This is a third paragraph with different styles.</p>
+    <main class="card">
+        <h1>A flexible card</h1>
+        <p>Resize the browser window, then add more text to see the card grow.</p>
+      </main>
+        <div class="box">
+            This is a box with box-sizing set to border-box.
+</body>
+</html>

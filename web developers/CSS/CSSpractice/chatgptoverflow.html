@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Overflow Properties</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+        }
+
+        h2 {
+            color: blue;
+        }
+
+        .box {
+            width: 250px;
+            height: 100px;
+            border: 3px solid black;
+            margin-bottom: 20px;
+            padding: 10px;
+            background-color: lightblue;
+        }
+
+        /* Overflow */
+        .box1 {
+            overflow: scroll;
+        }
+
+        /* Overflow-x */
+        .box2 {
+            overflow-x: scroll;
+            
+        }
+
+        /* Overflow-y */
+        .box3 {
+            overflow-x: hidden;
+            overflow-y: scroll;
+        }
+
+        /* Overflow-wrap */
+        .box4 {
+            overflow-wrap:break-word ;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Overflow Properties</h1>
+
+    <h2>1. Overflow</h2>
+    <div class="box box1">
+        This is an example of overflow property.
+        This content is longer than the box.
+        Scroll to see the remaining content.
+        This is extra content.
+    </div>
+
+    <h2>2. Overflow-x</h2>
+    <div class="box box2">
+        This is an example of overflow-x property.
+        This is a very long horizontal content
+        that demonstrates horizontal scrolling.
+    </div>
+
+    <h2>3. Overflow-y</h2>
+    <div class="box box3">
+        This is an example of overflow-y property.
+        <br><br>
+        This content demonstrates vertical scrolling.
+        <br><br>
+        More content is added here.
+        <br><br>
+        Scroll down to see more content.
+    </div>
+
+    <h2>4. Overflow-wrap</h2>
+    <div class="box box4">
+        ThisIsAVeryLongWordWithoutSpacesThatWillBreak
+        AndFitInsideTheBox.
+    </div>
+
+</body>
+</html>

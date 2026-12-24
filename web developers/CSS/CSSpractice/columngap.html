@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flexbox {
+  display: flex;
+  flex-flow: row wrap;
+  column-rule: 5px solid magenta;
+
+  column-gap: 70px;
+}
+
+.flexbox > div {
+  border: 1px solid green;
+  background-color: lime;
+  height: 35px;
+  flex: 200px;
+}
+div:nth-of-type(3n) {
+  flex: 300px;
+}
+    </style>
+</head>
+<body>
+    <div class="flexbox">
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+</body>
+</html>

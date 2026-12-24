@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Password Validation</h2>
+
+        <label>Enter Password:</label>
+        <input type="password" id="password"
+               placeholder="Enter your password">
+
+        <button onclick="checkPassword()">Check Password</button>
+
+        <p id="result"></p>
+    </div>
+
+    <script>
+        function checkPassword() {
+
+            const password = document.getElementById("password").value;
+
+            const hasMinimumLength = password.length >= 8;
+            const hasNumber = /\d/.test(password);
+
+            if (hasMinimumLength && hasNumber) {
+                document.getElementById("result").innerHTML =
+                "Password meets the basic requirements.";
+                document.getElementById("result").style.color = "green";
+            }
+            else {
+                document.getElementById("result").innerHTML =
+                "Password does not meet the requirements.";
+                document.getElementById("result").style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+const length = 12;
+const width = 5;
+
+const area = length * width;
+
+console.log("Length:", length);
+console.log("Width:", width);
+console.log("Area of rectangle:", area);
